@@ -1,0 +1,20 @@
+{
+  "type": "bundle",
+  "id": "bundle--5c22f00c-bcb5-4352-a378-7427fc129de9",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--ade13b39-e9dc-4954-b84a-5289e225d880",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Provider B trusts the trial redirect",
+      "indicator_types": [
+        "benign"
+      ],
+      "pattern": "[domain-name:value = 'redirect.invoice.example']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z"
+    }
+  ]
+}

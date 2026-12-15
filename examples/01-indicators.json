@@ -1,0 +1,56 @@
+{
+  "type": "bundle",
+  "id": "bundle--dce20e12-ed8c-4175-822d-0195f7d6d6e2",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--9d0b284c-dcbf-4efb-8f3c-ee4254b7562a",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Trial invoice sign-in page",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'login.invoice.example']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z",
+      "confidence": 85,
+      "labels": [
+        "invoice-trial"
+      ],
+      "object_marking_refs": [
+        "marking-definition--94868c89-83c2-464b-929b-a1a8aa3c8487"
+      ]
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--293a4ba7-8f5f-4c63-895c-e4e07f3e91ef",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Trial mail relay",
+      "indicator_types": [
+        "anomalous-activity"
+      ],
+      "pattern": "[ipv4-addr:value = '192.0.2.10']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z",
+      "confidence": 50
+    },
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--85e65e2b-db2f-4f80-8899-08c8b42696cf",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Trial invoice attachment",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[file:hashes.'SHA-256' = 'dde3cf6ee4bacf5078c3d0fbce816a67128e94e734361cd877f88fa6bf565526']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z"
+    }
+  ]
+}

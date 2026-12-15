@@ -1,0 +1,21 @@
+{
+  "type": "bundle",
+  "id": "bundle--d7129217-14f3-4e1c-8a46-d855a510bef6",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--94be227d-4e41-47be-ba88-782e886fc448",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-02T09:00:00.000Z",
+      "name": "Trial invoice preview",
+      "indicator_types": [
+        "benign"
+      ],
+      "pattern": "[domain-name:value = 'preview.invoice.example']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z",
+      "description": "Analyst confirmed a false positive."
+    }
+  ]
+}

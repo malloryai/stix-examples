@@ -1,0 +1,17 @@
+{
+  "type": "bundle",
+  "id": "bundle--e02b7b24-993c-4f96-925f-f66e035f73b8",
+  "objects": [
+    {
+      "type": "sighting",
+      "spec_version": "2.1",
+      "id": "sighting--dc9242d5-3be2-4d64-9bdb-c29ddf079a0c",
+      "created": "2026-12-01T09:15:00.000Z",
+      "modified": "2026-12-01T09:15:00.000Z",
+      "sighting_of_ref": "indicator--9d0b284c-dcbf-4efb-8f3c-ee4254b7562a",
+      "first_seen": "2026-12-01T09:15:00.000Z",
+      "last_seen": "2026-12-01T09:15:00.000Z",
+      "count": 1
+    }
+  ]
+}
