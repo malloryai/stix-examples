@@ -1,0 +1,20 @@
+{
+  "type": "bundle",
+  "id": "bundle--b564a851-f93f-410c-a6c1-1419f2ab9043",
+  "objects": [
+    {
+      "type": "indicator",
+      "spec_version": "2.1",
+      "id": "indicator--f27bec83-7d5f-4a7f-83bb-8e54e9869774",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Provider A flagged the trial redirect",
+      "indicator_types": [
+        "malicious-activity"
+      ],
+      "pattern": "[domain-name:value = 'redirect.invoice.example']",
+      "pattern_type": "stix",
+      "valid_from": "2026-12-01T09:00:00.000Z"
+    }
+  ]
+}

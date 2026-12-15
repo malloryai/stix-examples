@@ -1,0 +1,79 @@
+{
+  "type": "bundle",
+  "id": "bundle--916c9d32-8add-4f6a-b158-20036de341b8",
+  "objects": [
+    {
+      "type": "domain-name",
+      "spec_version": "2.1",
+      "id": "domain-name--376ffad7-0641-538f-bb72-a4933df81c7d",
+      "value": "cdn.invoice.example"
+    },
+    {
+      "type": "ipv4-addr",
+      "spec_version": "2.1",
+      "id": "ipv4-addr--59bca7b5-de05-591d-9d1c-266072549107",
+      "value": "192.0.2.44"
+    },
+    {
+      "type": "malware",
+      "spec_version": "2.1",
+      "id": "malware--df95125b-888a-48dd-a90c-e7954b384b13",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "Emotet",
+      "is_family": true
+    },
+    {
+      "type": "intrusion-set",
+      "spec_version": "2.1",
+      "id": "intrusion-set--42c4c8c2-39b2-45c7-9538-d8885eb45de1",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "name": "APT29"
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--2582a98d-0768-4e31-8b4a-75f898d8bb4a",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "relationship_type": "related-to",
+      "source_ref": "indicator--9d0b284c-dcbf-4efb-8f3c-ee4254b7562a",
+      "target_ref": "domain-name--376ffad7-0641-538f-bb72-a4933df81c7d",
+      "description": "Fictional Mallory trial. This is not a real attribution or observation."
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--0117bd22-7115-4996-827b-60f02b286af7",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "relationship_type": "resolves-to",
+      "source_ref": "domain-name--376ffad7-0641-538f-bb72-a4933df81c7d",
+      "target_ref": "ipv4-addr--59bca7b5-de05-591d-9d1c-266072549107",
+      "description": "Fictional Mallory trial. This is not a real attribution or observation."
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--b560aa01-fb94-46d5-a51f-aa6df74b1137",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--85e65e2b-db2f-4f80-8899-08c8b42696cf",
+      "target_ref": "malware--df95125b-888a-48dd-a90c-e7954b384b13",
+      "description": "Fictional Mallory trial. This is not a real attribution or observation."
+    },
+    {
+      "type": "relationship",
+      "spec_version": "2.1",
+      "id": "relationship--27204d6e-d354-44b0-ae84-c17fe1271644",
+      "created": "2026-12-01T09:00:00.000Z",
+      "modified": "2026-12-01T09:00:00.000Z",
+      "relationship_type": "indicates",
+      "source_ref": "indicator--9d0b284c-dcbf-4efb-8f3c-ee4254b7562a",
+      "target_ref": "intrusion-set--42c4c8c2-39b2-45c7-9538-d8885eb45de1",
+      "description": "Fictional Mallory trial. This is not a real attribution or observation."
+    }
+  ]
+}
